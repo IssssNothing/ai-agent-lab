@@ -1,0 +1,70 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# 测试与缓存
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# ---------- 模型与数据（体积大，不入库）----------
+*.gguf
+*.bin
+*.safetensors
+*.onnx
+models/
+chroma_db/
+*.sqlite
+*.sqlite3
+*.db
+
+# 评测产出的大文件
+eval/results/*.json
+!eval/results/.gitkeep
+
+# ---------- 配置与密钥 ----------
+.env
+.env.*
+!.env.example
+config.local.*
+*.key
+*.pem
+secrets.*
+
+# ---------- IDE ----------
+.idea/
+.vscode/
+*.iml
+*.swp
+*~
+
+# ---------- 操作系统 ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- 日志 ----------
+*.log
+logs/
+!docs/logs/.gitkeep
+
+# ---------- 临时文件 ----------
+tmp/
+temp/
+*.tmp
+*.bak
