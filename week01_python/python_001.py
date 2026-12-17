@@ -30,7 +30,7 @@ print("index"[0])
 print("index"[-1])
 # 切片的作用类似切割方法，拿从0开始，到2结束(不含)
 print("index"[0:2])
-# 或者可以用默认的放肆 ":"在前，则是从左到右，如果在后就是从右到左
+# 或者可以用默认的放 ":"在前，则是从左到右，如果在后就是从右到左
 print("index"[2:])
 print("index"[:2])
 
@@ -53,3 +53,29 @@ print(5 ** 2)
 
 
 #----------------------列表-------------------------
+#python数组是符合类型 不需像java那样强制固定类型
+squars = [1,3,4,6,7,9]
+# 可以直接加
+print(squars + [2,4,6])
+print(squars + [2,4,6,"333"])
+squars.append(4)
+
+# 对象的操作是一致的
+rgb = ["red"]
+argb = rgb
+argb.append("green")
+print(rgb)
+
+# 如果需要的是浅拷贝,那么可以用这个方式来
+rgb = ["red"]
+argb = rgb[:]
+argb.append("green")
+print(rgb)
+
+#列表可以嵌套
+array01 = ["array01"]
+array02 = ["array02"]
+array03 = [array01, array02]
+print(array03)
+
+
